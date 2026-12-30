@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Crumbs Bakery | Freshly Baked Happiness</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <a href="#home" class="logo">Sweet <span>Crumbs.</span></a>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#cart">My Cart </a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="order-btn">Order Now</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <p class="small-heading">FRESHLY BAKED EVERY DAY</p>
+
+        <h1>Made with Love,<br>
+            Baked with <span>Passion.</span>
+        </h1>
+
+        <p class="hero-text">
+            Discover delicious cakes, pastries and treats
+            made fresh with love and the finest ingredients.
+        </p>
+
+        <a href="#products" class="main-btn">Explore Our Menu →</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=900"
+             alt="Delicious bakery dessert">
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about section" id="about">
+
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=800"
+             alt="Fresh bakery products">
+    </div>
+
+    <div class="about-content">
+        <p class="small-heading">OUR STORY</p>
+
+        <h2>A Little Bakery,<br>
+            A Lot of <span>Love.</span>
+        </h2>
+
+        <p>
+            Welcome to Sweet Crumbs Bakery! We believe every
+            celebration deserves something sweet.
+
+            Our bakery brings you freshly prepared cakes,
+            cookies, cupcakes and pastries made with care,
+            quality ingredients and a passion for baking.
+        </p>
+
+        <a href="#contact" class="main-btn">Know More</a>
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+<section class="products section" id="products">
+
+    <p class="small-heading">OUR SPECIALITIES</p>
+
+    <h2>Freshly Baked <span>Delights</span></h2>
+
+    <p class="section-description">
+        A little sweetness makes every moment special.
+    </p>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"
+                 alt="Chocolate cake">
+            <h3>Chocolate Cake</h3>
+            <p>Rich, soft and delicious chocolate cake.</p>
+            <h4>₹650</h4>
+            <buttton class="add-cart-btn"
+            data-name="Chocolate Cake"
+            data-price="650">
+        Add to cart
+    </buttton>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600"
+                 alt="Cupcakes">
+            <h3>Vanilla Cupcakes</h3>
+            <p>Soft cupcakes with creamy frosting.</p>
+            <h4>₹80</h4>
+            <buttton class="add-cart-btn"
+            data-name="Vanilla Cupcakes"
+            data-price="80">
+        Add to cart
+    </buttton>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600"
+                 alt="Cookies">
+            <h3>Chocolate Cookies</h3>
+            <p>Crunchy cookies with chocolate chips.</p>
+            <h4>₹120</h4>
+            <buttton class="add-cart-btn"
+            data-name="Chocolate Cookies"
+            data-price="120">
+        Add to cart
+    </buttton>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600"
+                 alt="Fresh bread">
+            <h3>Fresh Bread</h3>
+            <p>Freshly baked, soft and delicious bread.</p>
+            <h4>₹60</h4>
+            <buttton class="add-cart-btn"
+            data-name="Fresh bread"
+            data-price="60">
+        Add to cart
+    </buttton>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=600"
+                 alt="Croissant">
+            <h3>Butter Croissant</h3>
+            <p>Golden, flaky and buttery pastries.</p>
+            <h4>₹100</h4>
+            <buttton class="add-cart-btn"
+            data-name="Butter Croissant"
+            data-price="100">
+        Add to cart
+    </buttton>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600"
+                 alt="Pastry">
+            <h3>Special Pastry</h3>
+            <p>A delightful treat for every occasion.</p>
+            <h4>₹90</h4>
+            <buttton class="add-cart-btn"
+            data-name="Special Pastry"
+            data-price="90">
+        Add to cart
+    </buttton>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SHOPPING CART -->
+
+<section class="shopping-cart section" id="cart">
+
+    <p class="small-heading">YOUR SELECTION</p>
+
+    <h2>My Shopping <span>Cart</span></h2>
+
+    <div id="cartItems">
+        <p>Your shopping cart is empty.</p>
+    </div>
+
+    <div class="cart-total">
+        <h3>Total Amount: ₹<span id="cartTotal">0</span></h3>
+
+        <button class="main-btn" id="checkoutBtn">
+            Proceed to Order →
+        </button>
+    </div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="features section">
+
+    <p class="small-heading">WHY SWEET CRUMBS?</p>
+    <h2>Made Special for <span>You</span></h2>
+
+    <div class="feature-grid">
+
+        <div class="feature">
+            <div>🥐</div>
+            <h3>Freshly Baked</h3>
+            <p>Fresh products prepared with care every day.</p>
+        </div>
+
+        <div class="feature">
+            <div>❤️</div>
+            <h3>Made with Love</h3>
+            <p>Every product is prepared with passion.</p>
+        </div>
+
+        <div class="feature">
+            <div>🎂</div>
+            <h3>Custom Cakes</h3>
+            <p>Special cakes for your memorable occasions.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+<section class="gallery section" id="gallery">
+
+    <p class="small-heading">OUR BAKERY</p>
+    <h2>Sweet Moments <span>Gallery</span></h2>
+
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Bakery pastry">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Cake">
+        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt="Cookies">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" alt="Bread">
+    </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="reviews section">
+
+    <p class="small-heading">HAPPY CUSTOMERS</p>
+    <h2>Sweet Words from <span>Our Customers</span></h2>
+
+    <div class="review-grid">
+
+        <div class="review-card">
+            <p>“The cakes are absolutely delicious.
+            Beautiful presentation and amazing taste!”</p>
+            <h3>Priya</h3>
+            <span>★★★★★</span>
+        </div>
+
+        <div class="review-card">
+            <p>“Fresh products, wonderful service
+            and my favourite place for desserts.”</p>
+            <h3>Rahul</h3>
+            <span>★★★★★</span>
+        </div>
+
+        <div class="review-card">
+            <p>“Loved the cupcakes and cookies.
+            Highly recommended!”</p>
+            <h3>Ananya</h3>
+            <span>★★★★★</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+
+    <p class="small-heading">GET IN TOUCH</p>
+    <h2>Let's Make Your Day <span>Sweet!</span></h2>
+
+    <p class="section-description">
+        Have a question or want to order a cake?
+        Send us an enquiry.
+    </p>
+
+    <form id="orderForm">
+
+        <input type="text" id="name"
+               placeholder="Your Name" required>
+
+        <input type="email" id="email"
+               placeholder="Your Email" required>
+
+        <input type="tel" id="phone"
+               placeholder="Your Phone Number" required>
+
+        <textarea id="message"
+                  placeholder="Tell us about your order..."
+                  required></textarea>
+
+        <button type="submit" class="main-btn">
+            Send Enquiry
+        </button>
+
+       <button type="submit" class="main-btn">
+    Send Enquiry
+</button>
+
+<button type="button" class="whatsapp-btn" id="whatsappOrder">
+    <span>☘</span> Order on WhatsApp
+</button>
+
+<p id="result" aria-live="polite"></p>
+        <p id="result" aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h2>Sweet <span>Crumbs.</span></h2>
+
+    <p>Freshly baked happiness, made with love.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Sweet Crumbs Bakery. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
